@@ -85,3 +85,46 @@ cd client
 npm ci # Does a clean install of the dependencies that are explicitly listed in package.json
 npm run dev # Opens a browser window to http://localhost:5173/
 ```
+
+## License
+
+- **Code:** The original software in this repository, including the API,
+  frontend, and example notebooks, is licensed under the
+  [MIT License](LICENSE).
+- **Dataset:** The original annotations and assessments in the ROBoto2
+  dataset are licensed under the [Creative Commons Attribution-NonCommercial 
+  4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/).
+
+Third-party materials, including source clinical trial articles,
+excerpts from those articles, and materials from the Cochrane RoB 2
+instrument, are excluded from these licenses and remain subject
+to their respective copyright and licensing terms.
+
+## Citation
+
+If you use ROBoto2 or its dataset in your research, please cite
+[Hevia et al. (EMNLP 2025)](https://aclanthology.org/2025.emnlp-demos.2/)
+
+```bibtex
+@inproceedings{hevia-etal-2025-roboto2,
+    title = "{ROBOTO}2: An Interactive System and Dataset for
+             {LLM}-assisted Clinical Trial Risk of Bias Assessment",
+    author = "Hevia, Anthony and
+              Chintalapati, Sanjana and
+              Lai, Veronica Ka Wai and
+              Tam, Nguyen Thanh and
+              Wong, Wai-Tat and
+              Klassen, Terry P and
+              Wang, Lucy Lu",
+    booktitle = "Proceedings of the 2025 Conference on Empirical
+                 Methods in Natural Language Processing:
+                 System Demonstrations",
+    month = nov,
+    year = "2025",
+    address = "Suzhou, China",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2025.emnlp-demos.2/",
+    doi = "10.18653/v1/2025.emnlp-demos.2",
+    pages = "12--25"
+}
+```
